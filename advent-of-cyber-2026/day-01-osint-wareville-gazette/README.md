@@ -26,3 +26,23 @@ wget 10.49.188.69
 
 ### 3. Extracted PDF metadata
 exiftool WarevilleGazetteAnnualReport2025.pdf
+
+Found--> Author : jfrostwood
+
+This was a username, not a real name.
+
+### 4. Found real person from username
+Searched `jfrostwood` on `/archive/` (Contributor Archive) + Our Team page.
+Found: `Jamie Frostwood - Features Editor - jamie.frostwood@gazette.thm`
+
+## Answers
+1. robots.txt
+2. jfrostwood
+3. Jamie Frostwood
+
+## What I Learned
+- Hidden pages can be found via robots.txt
+- PDF metadata can contain the author
+- A real person can be found from a username using OSINT(Open source Intelligence)
+  
+
